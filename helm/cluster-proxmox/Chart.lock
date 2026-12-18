@@ -1,9 +1,9 @@
 dependencies:
 - name: cluster
   repository: https://giantswarm.github.io/cluster-catalog
-  version: 9.6.0
+  version: 9.7.0
 - name: cluster-shared
   repository: https://giantswarm.github.io/cluster-catalog
   version: 0.7.1
-digest: sha256:d25defc6af8f947386f29cc997deb11bd62c49a0cdc2ed1cda15bebd8243f441
-generated: "2026-11-16T18:41:26.933829427Z"
+digest: sha256:4ebdeb6d1de684c0b07f4ed7c283a699284b5575de631ceb84c4c9ecfc80f509
+generated: "2026-12-18T03:05:20.986013979Z"
